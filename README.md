@@ -5,7 +5,7 @@ Polish, made by the PLLuM consortium and, since 2025, developed under HIVE AI. T
 is built on Mistral-Nemo-Base-2407. Its makers publish the weights as safetensors only, no GGUF. This repository
 converts the official weights, unchanged, into the GGUF file format Ollama runs, in two sizes: Q8_0 (13.0 GB, closest
 to the original) and Q4_K_M (7.5 GB, for smaller graphics cards). It also holds the tests and their results. Build it
-yourself (see Build).
+yourself (see Build). The text for its page on ollama.com is in `ollama-page.md`.
 
 Unofficial: not affiliated with or endorsed by the PLLuM consortium or HIVE AI. Model and scripts are Apache 2.0. Built
 and tested on 2026-12-16 and 2026-12-17 on Ubuntu 24.04, an NVIDIA RTX 3090 (24 GB) and Ollama 0.40.11, with flash
