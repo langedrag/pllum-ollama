@@ -1,0 +1,480 @@
+{
+ "texts": 79,
+ "mismatches": 0,
+ "results": [
+  {
+   "text": "Hello, world! How are you today?",
+   "ok": true,
+   "hf": 10,
+   "gguf": 10
+  },
+  {
+   "text": "Hyvää huomenta! Mitä kuuluu?",
+   "ok": true,
+   "hf": 12,
+   "gguf": 12
+  },
+  {
+   "text": "Grüß Gott, wie geht's? Straße, Größe, Äpfel.",
+   "ok": true,
+   "hf": 18,
+   "gguf": 18
+  },
+  {
+   "text": "Où est la bibliothèque ? C'est à côté de l'école.",
+   "ok": true,
+   "hf": 15,
+   "gguf": 15
+  },
+  {
+   "text": "Zażółć gęślą jaźń. Dzień dobry!",
+   "ok": true,
+   "hf": 19,
+   "gguf": 19
+  },
+  {
+   "text": "Hei! Hvordan går det? Blåbærsyltetøy.",
+   "ok": true,
+   "hf": 19,
+   "gguf": 19
+  },
+  {
+   "text": "Καλημέρα, τι κάνεις;",
+   "ok": true,
+   "hf": 11,
+   "gguf": 11
+  },
+  {
+   "text": "Добрий день! Як справи?",
+   "ok": true,
+   "hf": 10,
+   "gguf": 10
+  },
+  {
+   "text": "Bună ziua, ce mai faci?",
+   "ok": true,
+   "hf": 11,
+   "gguf": 11
+  },
+  {
+   "text": "def f(x):\n    return x  *  2\n\n\n\tif   x:\n\t\tpass",
+   "ok": true,
+   "hf": 21,
+   "gguf": 21
+  },
+  {
+   "text": "a  b   c    d     e      f       g        h",
+   "ok": true,
+   "hf": 16,
+   "gguf": 16
+  },
+  {
+   "text": "   leading spaces and trailing   ",
+   "ok": true,
+   "hf": 7,
+   "gguf": 7
+  },
+  {
+   "text": "1234567890 3.14159 1e-9 0x1F",
+   "ok": true,
+   "hf": 29,
+   "gguf": 29
+  },
+  {
+   "text": "emoji 🙂🚀 and CJK 中文 日本語",
+   "ok": true,
+   "hf": 17,
+   "gguf": 17
+  },
+  {
+   "text": "[INST]Napisz wiersz o wiośnie.[/INST]Wiosna, wiosna, ach to ty!",
+   "ok": true,
+   "hf": 25,
+   "gguf": 25
+  },
+  {
+   "text": "[INST]Hei![/INST]",
+   "ok": true,
+   "hf": 6,
+   "gguf": 6
+  },
+  {
+   "text": "---\nlicense: apache-2.0\nlanguage:\n- pl\npipeline_tag: text-generation\n---",
+   "ok": true,
+   "hf": 23,
+   "gguf": 23
+  },
+  {
+   "text": "<p align=\"center\">\n  <img src=\"https://pllum.org.pl/_nuxt/PLLuM_logo_RGB_color.DXNEc-VR.png\">\n</p>",
+   "ok": true,
+   "hf": 39,
+   "gguf": 39
+  },
+  {
+   "text": "# PLLuM: A Family of Polish Large Language Models",
+   "ok": true,
+   "hf": 13,
+   "gguf": 13
+  },
+  {
+   "text": "## Overview ",
+   "ok": true,
+   "hf": 4,
+   "gguf": 4
+  },
+  {
+   "text": "PLLuM is a family of large language models (LLMs) specialized in Polish with additional English data incorporated for broader generalization. Developed through an extensive collaboration with various ",
+   "ok": true,
+   "hf": 107,
+   "gguf": 107
+  },
+  {
+   "text": "In 2024, PLLuM models were developed by the PLLuM consortium. Since 2025, their development has continued under HIVE AI, a broader alliance of research institutions and organizations delivering digita",
+   "ok": true,
+   "hf": 61,
+   "gguf": 61
+  },
+  {
+   "text": "### Key Highlights ",
+   "ok": true,
+   "hf": 6,
+   "gguf": 6
+  },
+  {
+   "text": " - **Extensive Data Collection**   \nWe gathered large-scale, high-quality text data in Polish and English, focusing on rigorous cleaning and deduplication to ensure the highest training standards. \n- ",
+   "ok": true,
+   "hf": 151,
+   "gguf": 151
+  },
+  {
+   "text": "We created and expanded the first Polish-language preference corpus, featuring prompts and multiple model responses manually assessed by a demographically diverse team of annotators. This dataset teac",
+   "ok": true,
+   "hf": 68,
+   "gguf": 68
+  },
+  {
+   "text": "We developed custom benchmarks to evaluate our models on tasks relevant to Polish public administration, where PLLuM achieved top scores among all tested models. In broader Polish-language tasks, PLLu",
+   "ok": true,
+   "hf": 49,
+   "gguf": 49
+  },
+  {
+   "text": "## Model Description ",
+   "ok": true,
+   "hf": 5,
+   "gguf": 5
+  },
+  {
+   "text": "Below is a summary of the new PLLuM (denoted as 2512) models, created in December 2025. All model names link to their respective Hugging Face resources, while the base models and licenses link to the ",
+   "ok": true,
+   "hf": 89,
+   "gguf": 89
+  },
+  {
+   "text": "\n| Model Name                                            | Params | License                                                                                                                   | Based On",
+   "ok": true,
+   "hf": 1473,
+   "gguf": 1473
+  },
+  {
+   "text": "### Model Development ",
+   "ok": true,
+   "hf": 5,
+   "gguf": 5
+  },
+  {
+   "text": "- **Pretraining**:  Models were continued-pretrained on large-scale Polish corpora combined with a range of English texts. Following rigorous cleaning and deduplication, the dataset comprised ~6.7B wh",
+   "ok": true,
+   "hf": 178,
+   "gguf": 178
+  },
+  {
+   "text": "## Intended Use Cases ",
+   "ok": true,
+   "hf": 7,
+   "gguf": 7
+  },
+  {
+   "text": "- **General Language Tasks**: Text generation, summarization, extraction, question answering, etc. \n- **Domain-Specific Assistants**: Especially effective for Polish public administration and legal or",
+   "ok": true,
+   "hf": 81,
+   "gguf": 81
+  },
+  {
+   "text": " ## How to Use ",
+   "ok": true,
+   "hf": 6,
+   "gguf": 6
+  },
+  {
+   "text": "Each PLLuM model can be loaded via the Hugging Face Transformers library (or compatible frameworks). For RAG-based scenarios, pair the model with a relevant vector store or document retrieval system. ",
+   "ok": true,
+   "hf": 42,
+   "gguf": 42
+  },
+  {
+   "text": "Below are some recommended steps and code snippets: ",
+   "ok": true,
+   "hf": 12,
+   "gguf": 12
+  },
+  {
+   "text": "### 1. Installation ",
+   "ok": true,
+   "hf": 7,
+   "gguf": 7
+  },
+  {
+   "text": "Make sure you have the latest versions of `transformers` and `torch` (or another compatible deep learning framework) installed: ",
+   "ok": true,
+   "hf": 28,
+   "gguf": 28
+  },
+  {
+   "text": " ```bash ",
+   "ok": true,
+   "hf": 4,
+   "gguf": 4
+  },
+  {
+   "text": "pip install transformers accelerate torch  \n```\n ### 2. Using Transformers (AutoModelForCausalLM)  ",
+   "ok": true,
+   "hf": 26,
+   "gguf": 26
+  },
+  {
+   "text": " This is the recommended way for fine-grained control over generation parameters. \n  ```python\ndevice = \"cuda\" \nmodel_name = \"CYFRAGOVPL/PLLuM-12B-instruct-2512\"",
+   "ok": true,
+   "hf": 53,
+   "gguf": 53
+  },
+  {
+   "text": "tokenizer = AutoTokenizer.from_pretrained(model_name)\nmodel = AutoModelForCausalLM.from_pretrained(model_name).to(device) ",
+   "ok": true,
+   "hf": 32,
+   "gguf": 32
+  },
+  {
+   "text": "prompt = \"Napisz wiersz o wiośnie.\" \nmessages = [{\"role\": \"user\", \"content\": prompt}] ",
+   "ok": true,
+   "hf": 31,
+   "gguf": 31
+  },
+  {
+   "text": "input_ids = tokenizer.apply_chat_template(messages,  return_tensors=\"pt\").to(device) ",
+   "ok": true,
+   "hf": 22,
+   "gguf": 22
+  },
+  {
+   "text": "generated_ids = model.generate(**input_ids,  \n                               max_new_tokens=1000,  \n                               temperature=0.3) ",
+   "ok": true,
+   "hf": 32,
+   "gguf": 32
+  },
+  {
+   "text": "decoded = tokenizer.batch_decode(generated_ids)  \nprint(decoded[0])\n```",
+   "ok": true,
+   "hf": 20,
+   "gguf": 20
+  },
+  {
+   "text": "### 3.  Using Pipeline (Simplified)\n```python\nfrom transformers import pipeline ",
+   "ok": true,
+   "hf": 21,
+   "gguf": 21
+  },
+  {
+   "text": "model_name = \"CYFRAGOVPL/PLLuM-12B-instruct-2512\" ",
+   "ok": true,
+   "hf": 28,
+   "gguf": 28
+  },
+  {
+   "text": "pipe = pipeline(\"text-generation\", \n                 model=model_name, \n                 tokenizer=model_name, \n                 device=0) ",
+   "ok": true,
+   "hf": 32,
+   "gguf": 32
+  },
+  {
+   "text": "messages = [{\"role\": \"user\", \"content\": \"Napisz wiersz o wiośnie.\"}] \noutputs = pipe(messages, max_new_tokens=1000, do_sample=True, return_full_text=False) \nprint(outputs[0]['generated_text'])\n```",
+   "ok": true,
+   "hf": 64,
+   "gguf": 64
+  },
+  {
+   "text": "Your results may vary depending on model parameters (e.g., temperature, top_k, top_p), hardware, and other settings.",
+   "ok": true,
+   "hf": 27,
+   "gguf": 27
+  },
+  {
+   "text": "### 4.  Retrieval Augmented Generation (RAG)",
+   "ok": true,
+   "hf": 16,
+   "gguf": 16
+  },
+  {
+   "text": "During post-training, the models were additionally trained to perform well in Retrieval-Augmented Generation (RAG) settings. The prompt is in .jinja format, where docs is a list of document texts and ",
+   "ok": true,
+   "hf": 87,
+   "gguf": 87
+  },
+  {
+   "text": "Prompt:",
+   "ok": true,
+   "hf": 3,
+   "gguf": 3
+  },
+  {
+   "text": "```\nNumerowana lista dokumentów jest poniżej: \n--------------------- \n<results>{% for doc in docs %} \nDokument: {{ loop.index0 }} ",
+   "ok": true,
+   "hf": 39,
+   "gguf": 39
+  },
+  {
+   "text": "{{ doc }} ",
+   "ok": true,
+   "hf": 5,
+   "gguf": 5
+  },
+  {
+   "text": "{% endfor %}</results> \n--------------------- \nOdpowiedz na pytanie użytkownika wykorzystując tylko informacje znajdujące się w dokumentach, a nie wcześniejszą wiedzę. \nUdziel wysokiej jakości, popraw",
+   "ok": true,
+   "hf": 177,
+   "gguf": 177
+  },
+  {
+   "text": "Pytanie: {{ question }}\n```",
+   "ok": true,
+   "hf": 9,
+   "gguf": 9
+  },
+  {
+   "text": " ## Training Procedure \n - **hyperparameters**: Vary based on model size, typically including Adam or AdamW optimizers, a range of batch sizes, and carefully tuned learning rates. \n - **Hardware & Dur",
+   "ok": true,
+   "hf": 101,
+   "gguf": 101
+  },
+  {
+   "text": "- **Polish Language Tasks**: Across a variety of internal benchmarks and standard corpora, PLLuM consistently outperforms other models in accuracy, coherence, and safety metrics. ",
+   "ok": true,
+   "hf": 38,
+   "gguf": 38
+  },
+  {
+   "text": "- **Custom Tests**: A unique preference corpus and alignment tests ensure robust, safe, and contextually accurate responses.",
+   "ok": true,
+   "hf": 24,
+   "gguf": 24
+  },
+  {
+   "text": "## Limitations and Bias",
+   "ok": true,
+   "hf": 5,
+   "gguf": 5
+  },
+  {
+   "text": "- **Potential Hallucinations**: Like other LLMs, PLLuM may occasionally produce factually incorrect or fabricated content. \n- **Sensitivity & Bias**: While extensive preference learning has been done,",
+   "ok": true,
+   "hf": 77,
+   "gguf": 77
+  },
+  {
+   "text": "## Ethical Considerations\nPLLuM models are designed for constructive and responsible usage. Users should exercise caution when deploying them in production scenarios, especially for sensitive or regul",
+   "ok": true,
+   "hf": 68,
+   "gguf": 68
+  },
+  {
+   "text": "## Legal Aspects ",
+   "ok": true,
+   "hf": 6,
+   "gguf": 6
+  },
+  {
+   "text": "[AI Act Compliant Public Summary of Training Content for General Purpose  GenAI models](https://huggingface.co/CYFRAGOVPL/PLLuM-12B-instruct-2512/blob/main/PLLuM_2512_instruct_Public_Summary_of_Traini",
+   "ok": true,
+   "hf": 74,
+   "gguf": 74
+  },
+  {
+   "text": "## Citation",
+   "ok": true,
+   "hf": 4,
+   "gguf": 4
+  },
+  {
+   "text": "If you use PLLuM models or any part of this repository in your research or deployment, please cite as follows (BibTeX): \n```\n@article{kocon2025pllum, \ntitle = {PLLuM: A Family of Polish Large Language",
+   "ok": true,
+   "hf": 1332,
+   "gguf": 1332
+  },
+  {
+   "text": "The PLLuM second-generation models are developed under the banner of HIVE AI – a new initiative uniting scientific institutions and digital service providers working together to develop and implement ",
+   "ok": true,
+   "hf": 81,
+   "gguf": 81
+  },
+  {
+   "text": "## Contact and Support",
+   "ok": true,
+   "hf": 5,
+   "gguf": 5
+  },
+  {
+   "text": "For questions or contributions, please reach out via: hive@nask.pl",
+   "ok": true,
+   "hf": 17,
+   "gguf": 17
+  },
+  {
+   "text": "Join the [PLLuM Community on Discord](https://discord.gg/Kfr8nabfcz)",
+   "ok": true,
+   "hf": 25,
+   "gguf": 25
+  },
+  {
+   "text": "Learn more at the [official PLLuM website](https://pllum.org.pl)",
+   "ok": true,
+   "hf": 19,
+   "gguf": 19
+  },
+  {
+   "text": "We welcome feedback, collaboration, and further exploration of PLLuM models! ",
+   "ok": true,
+   "hf": 17,
+   "gguf": 17
+  },
+  {
+   "text": "## Acknowledgements",
+   "ok": true,
+   "hf": 3,
+   "gguf": 3
+  },
+  {
+   "text": "Project financed by the Minister of Digital Affairs under the targeted subsidy No. 1/WII/DBI/2025: “HIVE AI: Development and Pilot Implementation of LLMs in the Polish Public Administration” ",
+   "ok": true,
+   "hf": 48,
+   "gguf": 48
+  },
+  {
+   "text": "**Funding Amount**: approx. 18.5 mln PLN \n**Contract Signing Date**: 2025-03-25",
+   "ok": true,
+   "hf": 35,
+   "gguf": 35
+  },
+  {
+   "text": "{%- if messages[0]['role'] == 'system' %}\n    {%- set system_message = messages[0]['content'] %}\n    {%- set loop_messages = messages[1:] %}\n{%- else %}\n    {%- set loop_messages = messages %}\n{%- end",
+   "ok": true,
+   "hf": 59,
+   "gguf": 59
+  },
+  {
+   "text": "{{- bos_token }}\n{%- for message in loop_messages %}\n    {%- if (message['role'] == 'user') != (loop.index0 % 2 == 0) %}\n        {{- raise_exception('After the optional system message, conversation ro",
+   "ok": true,
+   "hf": 215,
+   "gguf": 215
+  }
+ ]
+}

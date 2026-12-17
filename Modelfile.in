@@ -1,0 +1,11 @@
+FROM @GGUF@
+
+# No TEMPLATE: Ollama renders prompts from the GGUF's chat template (the model's own chat_template.jinja).
+# No stop parameter: the end token </s> is the GGUF's end-of-sequence token.
+
+PARAMETER num_ctx 32768
+
+# Two LICENSE layers: this notice of changes (Apache 2.0 section 4b), then the full licence text,
+# appended from LICENSE by scripts/build.sh (section 4a).
+LICENSE """Model: CYFRAGOVPL/PLLuM-12B-instruct-2512 by the PLLuM consortium / HIVE AI, Apache License 2.0. Unofficial; not affiliated with or endorsed by its makers.
+Changes: weights converted from safetensors to GGUF and quantized with llama.cpp. No retraining."""

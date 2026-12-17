@@ -1,0 +1,330 @@
+{
+ "model": "pllum-12b-instruct-2512:12b-q4_K_M",
+ "fails": [],
+ "ps": {
+  "models": [
+   {
+    "name": "pllum-12b-instruct-2512:12b-q4_K_M",
+    "model": "pllum-12b-instruct-2512:12b-q4_K_M",
+    "size": 10271231835,
+    "digest": "a9b107d6c08ae19d7a245cb52fd1dd94c1526215c9920a1efdc0f9488b6a3979",
+    "details": {
+     "parent_model": "",
+     "format": "gguf",
+     "family": "llama",
+     "families": [
+      "llama"
+     ],
+     "parameter_size": "12.2B",
+     "quantization_level": "Q4_K_M"
+    },
+    "expires_at": "2319-03-29T00:10:57.325380882+01:00",
+    "size_vram": 10271231835,
+    "context_length": 32768,
+    "runner": "llamacpp"
+   }
+  ]
+ },
+ "tests": {
+  "multi-turn": {
+   "ok": true,
+   "request": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "My name is Ingrid."
+     },
+     {
+      "role": "assistant",
+      "content": "Nice to meet you, Ingrid!"
+     },
+     {
+      "role": "user",
+      "content": "What is the weather like on Mars?"
+     },
+     {
+      "role": "assistant",
+      "content": "Cold and dusty, around -60 °C on average."
+     },
+     {
+      "role": "user",
+      "content": "What is my name?"
+     }
+    ]
+   },
+   "response": {
+    "model": "pllum-12b-instruct-2512:12b-q4_K_M",
+    "created_at": "2026-12-16T23:23:39.004766054Z",
+    "message": {
+     "role": "assistant",
+     "content": "Your name is Ingrid."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 49402397676,
+    "load_duration": 30161659463,
+    "prompt_eval_count": 48,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 14696466000,
+    "eval_count": 6,
+    "eval_duration": 4535824000
+   }
+  },
+  "system": {
+   "ok": null,
+   "request": {
+    "messages": [
+     {
+      "role": "system",
+      "content": "Always answer in French."
+     },
+     {
+      "role": "user",
+      "content": "What is 2+2?"
+     }
+    ]
+   },
+   "response": {
+    "model": "pllum-12b-instruct-2512:12b-q4_K_M",
+    "created_at": "2026-12-16T23:23:39.064741475Z",
+    "message": {
+     "role": "assistant",
+     "content": "Quatre."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 59192043,
+    "load_duration": 453621,
+    "prompt_eval_count": 15,
+    "prompt_eval_cached_count": 2,
+    "prompt_eval_duration": 21401000,
+    "eval_count": 4,
+    "eval_duration": 33597000
+   }
+  },
+  "lang-en": {
+   "ok": true,
+   "request": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "What is the capital of Finland? Answer in one sentence."
+     }
+    ]
+   },
+   "response": {
+    "model": "pllum-12b-instruct-2512:12b-q4_K_M",
+    "created_at": "2026-12-16T23:23:39.186313046Z",
+    "message": {
+     "role": "assistant",
+     "content": "Helsinki is the capital of Finland."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 120943835,
+    "load_duration": 403898,
+    "prompt_eval_count": 15,
+    "prompt_eval_cached_count": 2,
+    "prompt_eval_duration": 21116000,
+    "eval_count": 10,
+    "eval_duration": 96946000
+   }
+  },
+  "lang-fi": {
+   "ok": true,
+   "request": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "Mikä on Suomen pääkaupunki? Vastaa yhdellä lauseella."
+     }
+    ]
+   },
+   "response": {
+    "model": "pllum-12b-instruct-2512:12b-q4_K_M",
+    "created_at": "2026-12-16T23:23:39.327095246Z",
+    "message": {
+     "role": "assistant",
+     "content": "Osuuskunta on Suomen pääkaupunki."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 140366361,
+    "load_duration": 410390,
+    "prompt_eval_count": 21,
+    "prompt_eval_cached_count": 2,
+    "prompt_eval_duration": 20996000,
+    "eval_count": 12,
+    "eval_duration": 116929000
+   }
+  },
+  "lang-de": {
+   "ok": true,
+   "request": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "Was ist die Hauptstadt von Finnland? Antworte in einem Satz."
+     }
+    ]
+   },
+   "response": {
+    "model": "pllum-12b-instruct-2512:12b-q4_K_M",
+    "created_at": "2026-12-16T23:23:39.447409229Z",
+    "message": {
+     "role": "assistant",
+     "content": "Helsinki ist die Hauptstadt von Finnland."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 119860322,
+    "load_duration": 382577,
+    "prompt_eval_count": 17,
+    "prompt_eval_cached_count": 2,
+    "prompt_eval_duration": 21564000,
+    "eval_count": 10,
+    "eval_duration": 95904000
+   }
+  },
+  "lang-fr": {
+   "ok": true,
+   "request": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "Quelle est la capitale de la Finlande ? Réponds en une phrase."
+     }
+    ]
+   },
+   "response": {
+    "model": "pllum-12b-instruct-2512:12b-q4_K_M",
+    "created_at": "2026-12-16T23:23:39.556439286Z",
+    "message": {
+     "role": "assistant",
+     "content": "La capitale de la Finlande est Helsinki."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 108582126,
+    "load_duration": 421320,
+    "prompt_eval_count": 19,
+    "prompt_eval_cached_count": 2,
+    "prompt_eval_duration": 20818000,
+    "eval_count": 9,
+    "eval_duration": 85429000
+   }
+  },
+  "lang-pl": {
+   "ok": true,
+   "request": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "Jaka jest stolica Finlandii? Odpowiedz jednym zdaniem."
+     }
+    ]
+   },
+   "response": {
+    "model": "pllum-12b-instruct-2512:12b-q4_K_M",
+    "created_at": "2026-12-16T23:23:39.665577815Z",
+    "message": {
+     "role": "assistant",
+     "content": "Stolicą Finlandii jest Helsinki."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 108709976,
+    "load_duration": 426339,
+    "prompt_eval_count": 18,
+    "prompt_eval_cached_count": 2,
+    "prompt_eval_duration": 21005000,
+    "eval_count": 9,
+    "eval_duration": 85315000
+   }
+  },
+  "lang-nb": {
+   "ok": true,
+   "request": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "Hva er hovedstaden i Finland? Svar med én setning."
+     }
+    ]
+   },
+   "response": {
+    "model": "pllum-12b-instruct-2512:12b-q4_K_M",
+    "created_at": "2026-12-16T23:23:39.795560838Z",
+    "message": {
+     "role": "assistant",
+     "content": "Helsinki er hovedstaden i Finland."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 129584625,
+    "load_duration": 378239,
+    "prompt_eval_count": 19,
+    "prompt_eval_cached_count": 2,
+    "prompt_eval_duration": 20596000,
+    "eval_count": 11,
+    "eval_duration": 106486000
+   }
+  },
+  "lang-sv": {
+   "ok": true,
+   "request": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "Vad är Finlands huvudstad? Svara med en mening."
+     }
+    ]
+   },
+   "response": {
+    "model": "pllum-12b-instruct-2512:12b-q4_K_M",
+    "created_at": "2026-12-16T23:23:39.904953153Z",
+    "message": {
+     "role": "assistant",
+     "content": "Finlandss huvudstad är Helsingfors."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 109046638,
+    "load_duration": 372328,
+    "prompt_eval_count": 17,
+    "prompt_eval_cached_count": 2,
+    "prompt_eval_duration": 21296000,
+    "eval_count": 9,
+    "eval_duration": 85276000
+   }
+  },
+  "code": {
+   "ok": null,
+   "request": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "Write a Python function that returns the n-th Fibonacci number."
+     }
+    ]
+   },
+   "response": {
+    "model": "pllum-12b-instruct-2512:12b-q4_K_M",
+    "created_at": "2026-12-16T23:23:40.470517701Z",
+    "message": {
+     "role": "assistant",
+     "content": "```python\ndef fibonacci(n):\n    if n == 0:\n        return 0\n    elif n == 1:\n        return 1\n    else:\n        return fibonacci(n-1) + fibonacci(n-2)\n```"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 565188713,
+    "load_duration": 303689,
+    "prompt_eval_count": 16,
+    "prompt_eval_cached_count": 2,
+    "prompt_eval_duration": 21321000,
+    "eval_count": 52,
+    "eval_duration": 541491000
+   }
+  }
+ }
+}

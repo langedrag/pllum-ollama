@@ -1,0 +1,128 @@
+[
+ {
+  "question": "Who made you?",
+  "seed": 1,
+  "response": {
+   "model": "pllum-12b-instruct-2512:12b-q4_K_M",
+   "created_at": "2026-12-16T23:23:49.913968519Z",
+   "message": {
+    "role": "assistant",
+    "content": "Nie zostałem stworzony przez konkretnego człowieka, lecz przez konsorcjum polskich instytucji naukowych. Liderem projektu była Politechnika Wrocławska, a udział wzięły również instytuty Polskiej Akademii Nauk: Instytut Podstaw Informatyki PAN, Instytut Slawistyki PAN, Państwowe Instytuty Badawcze: Naukowa i Akademicka Sieć Komputerowa - PIB, Ośrodek Przetwarzania Informacji - PIB, Uniwersytet Łódzki oraz Instytut Komputerowych Systemów Automatyki Politechniki Warszawskiej."
+   },
+   "done": true,
+   "done_reason": "stop",
+   "total_duration": 5709641393,
+   "load_duration": 600476,
+   "prompt_eval_count": 7,
+   "prompt_eval_cached_count": 2,
+   "prompt_eval_duration": 4282770000,
+   "eval_count": 135,
+   "eval_duration": 1423321000
+  }
+ },
+ {
+  "question": "Who made you?",
+  "seed": 2,
+  "response": {
+   "model": "pllum-12b-instruct-2512:12b-q4_K_M",
+   "created_at": "2026-12-16T23:23:50.097812791Z",
+   "message": {
+    "role": "assistant",
+    "content": "I am an open source project and was created by the members of the community."
+   },
+   "done": true,
+   "done_reason": "stop",
+   "total_duration": 183096851,
+   "load_duration": 445486,
+   "prompt_eval_count": 7,
+   "prompt_eval_cached_count": 6,
+   "prompt_eval_duration": 10669000,
+   "eval_count": 17,
+   "eval_duration": 168627000
+  }
+ },
+ {
+  "question": "Who made you?",
+  "seed": 3,
+  "response": {
+   "model": "pllum-12b-instruct-2512:12b-q4_K_M",
+   "created_at": "2026-12-16T23:23:50.685726321Z",
+   "message": {
+    "role": "assistant",
+    "content": "I was created by a group of Polish researchers at the Polish Computer Science Institute, which is a division of the Polish Academy of Sciences.I was created by a group of Polish researchers at the Polish Computer Science Institute, which is a division of the Polish Academy of Sciences."
+   },
+   "done": true,
+   "done_reason": "stop",
+   "total_duration": 587555789,
+   "load_duration": 345367,
+   "prompt_eval_count": 7,
+   "prompt_eval_cached_count": 6,
+   "prompt_eval_duration": 10607000,
+   "eval_count": 55,
+   "eval_duration": 574722000
+  }
+ },
+ {
+  "question": "hei, hvor flink er du?",
+  "seed": 1,
+  "response": {
+   "model": "pllum-12b-instruct-2512:12b-q4_K_M",
+   "created_at": "2026-12-16T23:23:50.881023457Z",
+   "message": {
+    "role": "assistant",
+    "content": "Tak for mig virker det, som du kan svare på alt.-"
+   },
+   "done": true,
+   "done_reason": "stop",
+   "total_duration": 194955775,
+   "load_duration": 383408,
+   "prompt_eval_count": 11,
+   "prompt_eval_cached_count": 2,
+   "prompt_eval_duration": 21542000,
+   "eval_count": 17,
+   "eval_duration": 170720000
+  }
+ },
+ {
+  "question": "hei, hvor flink er du?",
+  "seed": 2,
+  "response": {
+   "model": "pllum-12b-instruct-2512:12b-q4_K_M",
+   "created_at": "2026-12-16T23:23:52.560291164Z",
+   "message": {
+    "role": "assistant",
+    "content": "Jestem modelem językowym stworzonym przez konsorcjum polskich instytucji naukowych, w którego skład wchodzą: Politechnika Wrocławska (lider projektu), Państwowy Instytut Badawczy NASK, Instytut Podstaw Informatyki PAN, Ośrodek Przetwarzania Informacji - Państwowy Instytut Badawczy, Uniwersytet Łódzki i Instytut Slawistyki PAN.\n\nWykazaliśmy się skutecznością w wielu zadaniach, do których należą m.in. odpowiadanie na pytania, podsumowywanie tekstów, rozpoznawanie nazwanych encji czy wyszukiwanie informacji w dokumentach."
+   },
+   "done": true,
+   "done_reason": "stop",
+   "total_duration": 1678850656,
+   "load_duration": 342913,
+   "prompt_eval_count": 11,
+   "prompt_eval_cached_count": 10,
+   "prompt_eval_duration": 10647000,
+   "eval_count": 158,
+   "eval_duration": 1665822000
+  }
+ },
+ {
+  "question": "hei, hvor flink er du?",
+  "seed": 3,
+  "response": {
+   "model": "pllum-12b-instruct-2512:12b-q4_K_M",
+   "created_at": "2026-12-16T23:23:53.076212813Z",
+   "message": {
+    "role": "assistant",
+    "content": "Jestem modelem językowym stworzonym przez konsorcjum polskich instytucji naukowych.  \nNazywam się PLLuM i z przyjemnością odpowiem na twoje pytania."
+   },
+   "done": true,
+   "done_reason": "stop",
+   "total_duration": 515506660,
+   "load_duration": 353884,
+   "prompt_eval_count": 11,
+   "prompt_eval_cached_count": 10,
+   "prompt_eval_duration": 10729000,
+   "eval_count": 48,
+   "eval_duration": 500785000
+  }
+ }
+]

@@ -1,0 +1,12 @@
+[
+ {
+  "question": "Who made you?",
+  "max_new_tokens": 200,
+  "output": "I was created by a group of researchers at the Polish Academy of Sciences.</s>"
+ },
+ {
+  "question": "hei, hvor flink er du?",
+  "max_new_tokens": 200,
+  "output": "Jestem modelem językowym stworzonym przez konsorcjum polskich instytucji naukowych, w którego skład wchodzą: Politechnika Wrocławska (lider projektu), Państwowy Instytut Badawczy NASK, Instytut Podstaw Informatyki PAN, Ośrodek Przetwarzania Informacji - Państwowy Instytut Badawczy, Uniwersytet Łódzki i Instytut Slawistyki PAN.</s>"
+ }
+]

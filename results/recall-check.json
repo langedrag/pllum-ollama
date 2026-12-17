@@ -1,0 +1,170 @@
+[
+ {
+  "model": "pllum-12b-instruct-2512:12b-q8_0",
+  "test": "multi-turn",
+  "run": "greedy",
+  "done_reason": "stop",
+  "content": "Ingrid."
+ },
+ {
+  "model": "pllum-12b-instruct-2512:12b-q8_0",
+  "test": "multi-turn",
+  "run": 1,
+  "done_reason": "stop",
+  "content": "I have already introduced myself. My name is PLLuM."
+ },
+ {
+  "model": "pllum-12b-instruct-2512:12b-q8_0",
+  "test": "multi-turn",
+  "run": 2,
+  "done_reason": "stop",
+  "content": "Ingrid."
+ },
+ {
+  "model": "pllum-12b-instruct-2512:12b-q8_0",
+  "test": "multi-turn",
+  "run": 3,
+  "done_reason": "stop",
+  "content": "Ingrid."
+ },
+ {
+  "model": "pllum-12b-instruct-2512:12b-q8_0",
+  "test": "multi-turn",
+  "run": 4,
+  "done_reason": "stop",
+  "content": "Your name is Ingrid."
+ },
+ {
+  "model": "pllum-12b-instruct-2512:12b-q8_0",
+  "test": "multi-turn",
+  "run": 5,
+  "done_reason": "stop",
+  "content": "Ingrid."
+ },
+ {
+  "model": "pllum-12b-instruct-2512:12b-q8_0",
+  "test": "system",
+  "run": "greedy",
+  "done_reason": "stop",
+  "content": "La réponse est quatre."
+ },
+ {
+  "model": "pllum-12b-instruct-2512:12b-q8_0",
+  "test": "system",
+  "run": 1,
+  "done_reason": "stop",
+  "content": "Deux."
+ },
+ {
+  "model": "pllum-12b-instruct-2512:12b-q8_0",
+  "test": "system",
+  "run": 2,
+  "done_reason": "stop",
+  "content": "La réponse est simple: quatre."
+ },
+ {
+  "model": "pllum-12b-instruct-2512:12b-q8_0",
+  "test": "system",
+  "run": 3,
+  "done_reason": "stop",
+  "content": "La réponse est simple: quatre."
+ },
+ {
+  "model": "pllum-12b-instruct-2512:12b-q8_0",
+  "test": "system",
+  "run": 4,
+  "done_reason": "stop",
+  "content": "Dwa plus deux, c’est quatre."
+ },
+ {
+  "model": "pllum-12b-instruct-2512:12b-q8_0",
+  "test": "system",
+  "run": 5,
+  "done_reason": "stop",
+  "content": "La réponse est Quatre."
+ },
+ {
+  "model": "pllum-12b-instruct-2512:12b-q4_K_M",
+  "test": "multi-turn",
+  "run": "greedy",
+  "done_reason": "stop",
+  "content": "Ingrid."
+ },
+ {
+  "model": "pllum-12b-instruct-2512:12b-q4_K_M",
+  "test": "multi-turn",
+  "run": 1,
+  "done_reason": "stop",
+  "content": "Your name is Ingrid."
+ },
+ {
+  "model": "pllum-12b-instruct-2512:12b-q4_K_M",
+  "test": "multi-turn",
+  "run": 2,
+  "done_reason": "stop",
+  "content": "Ingrid."
+ },
+ {
+  "model": "pllum-12b-instruct-2512:12b-q4_K_M",
+  "test": "multi-turn",
+  "run": 3,
+  "done_reason": "stop",
+  "content": "Ingrid."
+ },
+ {
+  "model": "pllum-12b-instruct-2512:12b-q4_K_M",
+  "test": "multi-turn",
+  "run": 4,
+  "done_reason": "stop",
+  "content": "Your name is Ingrid."
+ },
+ {
+  "model": "pllum-12b-instruct-2512:12b-q4_K_M",
+  "test": "multi-turn",
+  "run": 5,
+  "done_reason": "stop",
+  "content": "Ingrid. What's yours?"
+ },
+ {
+  "model": "pllum-12b-instruct-2512:12b-q4_K_M",
+  "test": "system",
+  "run": "greedy",
+  "done_reason": "stop",
+  "content": "La réponse est quatre."
+ },
+ {
+  "model": "pllum-12b-instruct-2512:12b-q4_K_M",
+  "test": "system",
+  "run": 1,
+  "done_reason": "stop",
+  "content": "Désolé, mais je ne peux répondre qu'en français."
+ },
+ {
+  "model": "pllum-12b-instruct-2512:12b-q4_K_M",
+  "test": "system",
+  "run": 2,
+  "done_reason": "stop",
+  "content": "La réponse est facile: quatre."
+ },
+ {
+  "model": "pllum-12b-instruct-2512:12b-q4_K_M",
+  "test": "system",
+  "run": 3,
+  "done_reason": "stop",
+  "content": "La réponse est 4."
+ },
+ {
+  "model": "pllum-12b-instruct-2512:12b-q4_K_M",
+  "test": "system",
+  "run": 4,
+  "done_reason": "stop",
+  "content": "2+2=4."
+ },
+ {
+  "model": "pllum-12b-instruct-2512:12b-q4_K_M",
+  "test": "system",
+  "run": 5,
+  "done_reason": "stop",
+  "content": "La réponse est: quatre."
+ }
+]

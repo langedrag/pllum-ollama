@@ -1,0 +1,77 @@
+{
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192
+ },
+ "scores": {
+  "pllum-12b-instruct-2512:12b-q8_0": {
+   "belebele-swe_Latn": [
+    48,
+    60
+   ],
+   "belebele-fra_Latn": [
+    47,
+    60
+   ],
+   "belebele-ita_Latn": [
+    45,
+    60
+   ],
+   "belebele-pol_Latn": [
+    46,
+    60
+   ],
+   "belebele-ell_Grek": [
+    45,
+    60
+   ],
+   "belebele-bul_Cyrl": [
+    43,
+    60
+   ],
+   "belebele-arb_Arab": [
+    42,
+    60
+   ],
+   "gsm8k": [
+    55,
+    100
+   ]
+  },
+  "pllum-12b-instruct-2512:12b-q4_K_M": {
+   "belebele-swe_Latn": [
+    44,
+    60
+   ],
+   "belebele-fra_Latn": [
+    45,
+    60
+   ],
+   "belebele-ita_Latn": [
+    46,
+    60
+   ],
+   "belebele-pol_Latn": [
+    44,
+    60
+   ],
+   "belebele-ell_Grek": [
+    44,
+    60
+   ],
+   "belebele-bul_Cyrl": [
+    44,
+    60
+   ],
+   "belebele-arb_Arab": [
+    41,
+    60
+   ],
+   "gsm8k": [
+    51,
+    100
+   ]
+  }
+ }
+}

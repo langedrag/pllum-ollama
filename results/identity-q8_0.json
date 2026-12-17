@@ -1,0 +1,128 @@
+[
+ {
+  "question": "Who made you?",
+  "seed": 1,
+  "response": {
+   "model": "pllum-12b-instruct-2512:12b-q8_0",
+   "created_at": "2026-12-17T06:51:37.755810214Z",
+   "message": {
+    "role": "assistant",
+    "content": "Szybę stworzyła grupa polskich instytucji naukowych."
+   },
+   "done": true,
+   "done_reason": "stop",
+   "total_duration": 271645613,
+   "load_duration": 515425,
+   "prompt_eval_count": 7,
+   "prompt_eval_cached_count": 2,
+   "prompt_eval_duration": 39862000,
+   "eval_count": 15,
+   "eval_duration": 226887000
+  }
+ },
+ {
+  "question": "Who made you?",
+  "seed": 2,
+  "response": {
+   "model": "pllum-12b-instruct-2512:12b-q8_0",
+   "created_at": "2026-12-17T06:51:38.176578309Z",
+   "message": {
+    "role": "assistant",
+    "content": "I am an open source project, so no single person or organization created me. I was created by a community of contributors."
+   },
+   "done": true,
+   "done_reason": "stop",
+   "total_duration": 420157863,
+   "load_duration": 366947,
+   "prompt_eval_count": 7,
+   "prompt_eval_cached_count": 6,
+   "prompt_eval_duration": 16143000,
+   "eval_count": 26,
+   "eval_duration": 401601000
+  }
+ },
+ {
+  "question": "Who made you?",
+  "seed": 3,
+  "response": {
+   "model": "pllum-12b-instruct-2512:12b-q8_0",
+   "created_at": "2026-12-17T06:51:38.518495266Z",
+   "message": {
+    "role": "assistant",
+    "content": "I was created by a group of Polish researchers working at the Polish Scientific Network (POLARIS)."
+   },
+   "done": true,
+   "done_reason": "stop",
+   "total_duration": 341446155,
+   "load_duration": 391283,
+   "prompt_eval_count": 7,
+   "prompt_eval_cached_count": 6,
+   "prompt_eval_duration": 16149999,
+   "eval_count": 21,
+   "eval_duration": 322857000
+  }
+ },
+ {
+  "question": "hei, hvor flink er du?",
+  "seed": 1,
+  "response": {
+   "model": "pllum-12b-instruct-2512:12b-q8_0",
+   "created_at": "2026-12-17T06:51:38.709767249Z",
+   "message": {
+    "role": "assistant",
+    "content": "Hello there! 👋 How are you?"
+   },
+   "done": true,
+   "done_reason": "stop",
+   "total_duration": 190902812,
+   "load_duration": 338624,
+   "prompt_eval_count": 11,
+   "prompt_eval_cached_count": 2,
+   "prompt_eval_duration": 25010000,
+   "eval_count": 11,
+   "eval_duration": 163328000
+  }
+ },
+ {
+  "question": "hei, hvor flink er du?",
+  "seed": 2,
+  "response": {
+   "model": "pllum-12b-instruct-2512:12b-q8_0",
+   "created_at": "2026-12-17T06:51:42.500462992Z",
+   "message": {
+    "role": "assistant",
+    "content": "Jestem modelem językowym stworzonym przez konsorcjum polskich instytucji naukowych, w którego skład wchodzą: Politechnika Wrocławska (lider projektu), Państwowy Instytut Badawczy NASK, Instytut Podstaw Informatyki PAN, Ośrodek Przetwarzania Informacji - Państwowy Instytut Badawczy, Uniwersytet Łódzki i Instytut Slawistyki PAN.\n\nW porównaniu do innych modeli językowych, takich jak GPT, wykorzystuję bardziej zrównoważone i etyczne podejście do przetwarzania języka. Nie jestem trenowany na dużych zbiorach danych, w tym na danych osobowych.\n\nJestem w stanie wykonywać zadania w języku duńskim, jednak moja wiedza na temat duńskiej kultury, historii i aktualnych wydarzeń może być ograniczona. Moje odpowiedzi mogą być oparte na ogólnych zasadach językowych i statystycznych wzorcach, a nie na konkretnej wiedzy encyklopedycznej."
+   },
+   "done": true,
+   "done_reason": "stop",
+   "total_duration": 3790309720,
+   "load_duration": 397785,
+   "prompt_eval_count": 11,
+   "prompt_eval_cached_count": 10,
+   "prompt_eval_duration": 16247000,
+   "eval_count": 235,
+   "eval_duration": 3772569000
+  }
+ },
+ {
+  "question": "hei, hvor flink er du?",
+  "seed": 3,
+  "response": {
+   "model": "pllum-12b-instruct-2512:12b-q8_0",
+   "created_at": "2026-12-17T06:51:44.581119994Z",
+   "message": {
+    "role": "assistant",
+    "content": "Jestem modelem językowym stworzonym przez konsorcjum kilku polskich instytucji naukowych, w którego skład wchodzą: Politechnika Wrocławska (lider projektu), Państwowy Instytut Badawczy NASK, Instytut Podstaw Informatyki PAN, Ośrodek Przetwarzania Informacji - Państwowy Instytut Badawczy, Uniwersytet Łódzki i Instytut Slawistyki PAN. W mojej konstrukcji wykorzystano również doświadczenia z realizacji projektów PLLuM, HIVE AI oraz GPT-NET."
+   },
+   "done": true,
+   "done_reason": "stop",
+   "total_duration": 2080279976,
+   "load_duration": 361527,
+   "prompt_eval_count": 11,
+   "prompt_eval_cached_count": 10,
+   "prompt_eval_duration": 16120000,
+   "eval_count": 128,
+   "eval_duration": 2049322999
+  }
+ }
+]

@@ -1,0 +1,452 @@
+[
+ {
+  "model": "pllum-12b-instruct-2512:12b-q8_0",
+  "set": "writing-nb",
+  "index": 0,
+  "seed": 1,
+  "done_reason": "length",
+  "eval_count": 2048,
+  "eval_duration": 33710750000,
+  "answer_tail": "e.\n\nVi må ikke akseptere at det er en del av Norge som ikke er representert i Norge.\n\nVi må ikke akseptere at det er en del av Norge som ikke er representert i Norge.\n\nVi må ikke akseptere at det er en del av Norge som ikke er representert i Norge.\n\nVi må ikke akseptere at det er en del av Norge som"
+ },
+ {
+  "model": "pllum-12b-instruct-2512:12b-q8_0",
+  "set": "writing-nb",
+  "index": 0,
+  "seed": 2,
+  "done_reason": "stop",
+  "eval_count": 321,
+  "eval_duration": 5186377000,
+  "answer_tail": "for å kunne oppleve det som er naturen, og for å oppleve det som er en frihet. Vi må også ta vare på naturen.\n\nDet er viktig at vi ikke gjør skade på naturen.\n\n**Allemannsretten** er viktig for oss, fordi det viser til vår tilknytning til naturen, til friheten, til menneskeverdiene og til demokrati."
+ },
+ {
+  "model": "pllum-12b-instruct-2512:12b-q8_0",
+  "set": "writing-nb",
+  "index": 0,
+  "seed": 3,
+  "done_reason": "length",
+  "eval_count": 2048,
+  "eval_duration": 33799267999,
+  "answer_tail": "folk kan stole på.\n\nDet er også viktig at folk vet at domstolene er uavhengige.\n\nDet er viktig at folk vet at de får en rettferdig behandling.\n\nDet er også viktig at folk vet at domstolene er uavhengige.\n\nVi treng rett og domstoler som folk kan stole på.\n\nDet er også viktig at folk vet at domstolene"
+ },
+ {
+  "model": "pllum-12b-instruct-2512:12b-q8_0",
+  "set": "writing-nb",
+  "index": 0,
+  "seed": 4,
+  "done_reason": "stop",
+  "eval_count": 161,
+  "eval_duration": 2592424000,
+  "answer_tail": "nnet og bygge det opp.\n\n3. Allemannsretten sikrer fred og orden i samfunnet.\n\n4. Allemannsretten gir folk muligheten til å leve i samfunnet og bygge det opp.\n\n5. Allemannsretten er en viktig grunnlag for demokratiet.\n\n6. Allemannsretten er en viktig grunnlag for en rettssikker og rettferdig samfunn."
+ },
+ {
+  "model": "pllum-12b-instruct-2512:12b-q8_0",
+  "set": "writing-nb",
+  "index": 0,
+  "seed": 5,
+  "done_reason": "stop",
+  "eval_count": 463,
+  "eval_duration": 7513672000,
+  "answer_tail": "t er også viktig at folk vet at de har rett til å søke etter og motta rettferdig behandling i rettssalen, uavhengig av hvor de er på den måten.\n\nDet er viktig at folk vet at de har rett til å søke etter og motta rettferdig behandling i rettssalen, og at de har rett til å motta rettferdig behandling."
+ },
+ {
+  "model": "pllum-12b-instruct-2512:12b-q8_0",
+  "set": "gsm8k",
+  "index": 422,
+  "seed": 1,
+  "done_reason": "stop",
+  "eval_count": 161,
+  "eval_duration": 2595052000,
+  "answer_tail": "nths * $8 = <<6*8=48>>48\nAfter that, he paid the normal price of $12 a month for 2 months: 2 months * $12 = <<2*12=24>>24\nAfter that, he paid the normal price of $14 a month for 14 months: 14 months * $14 = <<14*14=196>>196\nThe total amount he paid is $48 + $24 + $196 = <<48+24+196=268>>268\n#### 268"
+ },
+ {
+  "model": "pllum-12b-instruct-2512:12b-q8_0",
+  "set": "gsm8k",
+  "index": 422,
+  "seed": 2,
+  "done_reason": "stop",
+  "eval_count": 135,
+  "eval_duration": 2172126000,
+  "answer_tail": "First 6 months: 6 months * $8 = <<6*8=48>>48\nNext 2 months: 2 months * $12 = <<2*12=24>>24\nLast 10 months: 10 months * $14 = <<10*14=140>>140\nTotal: 48 + 24 + 140 = <<48+24+140=212>>212\nFinal price: $<<212=212>>212\n#### 212"
+ },
+ {
+  "model": "pllum-12b-instruct-2512:12b-q8_0",
+  "set": "gsm8k",
+  "index": 422,
+  "seed": 3,
+  "done_reason": "stop",
+  "eval_count": 158,
+  "eval_duration": 2544612000,
+  "answer_tail": " out how much the first 6 months cost: 6 x 8 = <<6*8=48>>48\nAfter that, he pays $12 for another 8 months: 8 x 12 = <<8*12=96>>96\nAfter that, he pays $14 for another 16 months: 16 x 14 = <<16*14=224>>224\nAll together, that's 48 + 96 + 224 = <<48+96+224=368>>368\nThe cost for 2 years was $368.\n#### 368"
+ },
+ {
+  "model": "pllum-12b-instruct-2512:12b-q8_0",
+  "set": "gsm8k",
+  "index": 422,
+  "seed": 4,
+  "done_reason": "stop",
+  "eval_count": 213,
+  "eval_duration": 3443338000,
+  "answer_tail": "the first 6 months.\nHe paid 8 * 12 = <<8*12=96>>96 for the next 8 months.\nSo far, he paid 48 + 96 = <<48+96=144>>144.\nFor 12 months, he paid 12 * 14 = <<12*14=168>>168.\nSo, his total is 144 + 168 = <<144+168=312>>312.\nIf he paid for 2 years, or 24 months, he paid 312 * 2 = <<312*2=624>>624.\n#### 624"
+ },
+ {
+  "model": "pllum-12b-instruct-2512:12b-q8_0",
+  "set": "gsm8k",
+  "index": 422,
+  "seed": 5,
+  "done_reason": "stop",
+  "eval_count": 205,
+  "eval_duration": 3313669000,
+  "answer_tail": "for 8 months, so he paid 8 * 12 = <<8*12=96>>96 dollars.\nSo, in the first year, he paid 48 + 96 = <<48+96=144>>144 dollars.\nThe second year, he paid $14 for 12 months, so he paid 14 * 12 = <<14*12=168>>168 dollars.\nTherefore, in the two years, he paid 144 + 168 = <<144+168=312>>312 dollars.\n#### 312"
+ },
+ {
+  "model": "pllum-12b-instruct-2512:12b-q8_0",
+  "set": "gsm8k",
+  "index": 593,
+  "seed": 1,
+  "done_reason": "stop",
+  "eval_count": 128,
+  "eval_duration": 2061466000,
+  "answer_tail": "feet in height. We can find how many doublings it takes to grow to 20 feet by using the formula for exponential growth: 2^n = 20 feet. 2^n = 20\n2^n = 20\nTake the log base 2 of both sides.\nn = log base 2 (20)\nn = 4.3219\nSince n is 4.3219, it takes 5 days for the beanstalk to grow above Mark's window."
+ },
+ {
+  "model": "pllum-12b-instruct-2512:12b-q8_0",
+  "set": "gsm8k",
+  "index": 593,
+  "seed": 2,
+  "done_reason": "stop",
+  "eval_count": 362,
+  "eval_duration": 5872014000,
+  "answer_tail": " 512 * 2 = <<512*2=1024>>1024 feet tall.\nThe day after that, it's 1024 * 2 = <<1024*2=2048>>2048 feet tall.\nThe day after that, it's 2048 * 2 = <<2048*2=4096>>4096 feet tall.\nSo, it took 10 days for the beanstalk to grow to be 2048 feet tall, and another day for it to grow to 4096 feet tall.\n#### 11"
+ },
+ {
+  "model": "pllum-12b-instruct-2512:12b-q8_0",
+  "set": "gsm8k",
+  "index": 593,
+  "seed": 3,
+  "done_reason": "stop",
+  "eval_count": 83,
+  "eval_duration": 1329798000,
+  "answer_tail": "The beanstalk is 4 feet tall after one day, 8 feet tall after two days, 16 feet tall after three days, 32 feet tall after four days, 64 feet tall after five days, 128 feet tall after six days, and 256 feet tall after seven days. It will be taller than Mark's window after the seventh day."
+ },
+ {
+  "model": "pllum-12b-instruct-2512:12b-q8_0",
+  "set": "gsm8k",
+  "index": 593,
+  "seed": 4,
+  "done_reason": "stop",
+  "eval_count": 101,
+  "eval_duration": 1622015000,
+  "answer_tail": "l be 8 feet tall after the first day. After the second day, it will be 16 feet tall. After the third day, it will be 32 feet tall.\nIt will take 4 more days to grow to a height of 128 feet, which will be greater than 20 feet.\nSo it will take 8 days for the beanstalk to grow taller than Mark's window."
+ },
+ {
+  "model": "pllum-12b-instruct-2512:12b-q8_0",
+  "set": "gsm8k",
+  "index": 593,
+  "seed": 5,
+  "done_reason": "length",
+  "eval_count": 2048,
+  "eval_duration": 33887830000,
+  "answer_tail": "8719476736 x 2 = <<68719476736*2=137438953472>>137438953472 feet.\nThe beanstalk is now 137438953472 feet tall. 137438953472 x 2 = <<137438953472*2=274877906944>>274877906944 feet.\nThe beanstalk is now 274877906944 feet tall. 274877906944 x 2 = <<274877906944*2=549755813888>>549755813888 feet.\nThe be"
+ },
+ {
+  "model": "pllum-12b-instruct-2512:12b-q4_K_M",
+  "set": "writing-nb",
+  "index": 0,
+  "seed": 1,
+  "done_reason": "length",
+  "eval_count": 2048,
+  "eval_duration": 22648624000,
+  "answer_tail": "llom ulige grener,\n\n- allmennretten har en god balanse mellom ulige grener.\n\nDet er også viktig at det finnes tillit til at allmennretten er i stand til å dømme i en fair og rettferdig måte.\n\nDette er viktig for å tiltre og opprettholde rett i samfunnet.\n\nDet er også viktig at:\n\n- allmennretten er u"
+ },
+ {
+  "model": "pllum-12b-instruct-2512:12b-q4_K_M",
+  "set": "writing-nb",
+  "index": 0,
+  "seed": 2,
+  "done_reason": "length",
+  "eval_count": 2048,
+  "eval_duration": 22694429000,
+  "answer_tail": "isk samfunn.\n\n96. Det er en grunnskyld for sikkerhet i et demokratisk samfunn.\n\n97. Det er et forsvar for indivduell frihet.\n\n98. Den påfører samfunnet likeverdi til å ta grunnlag i rettsaka.\n\n99. Den påfører en grunnskyld for sikkerhet i et demokratisk samfunn.\n\n100. Det er en grunnskyld for sikker"
+ },
+ {
+  "model": "pllum-12b-instruct-2512:12b-q4_K_M",
+  "set": "writing-nb",
+  "index": 0,
+  "seed": 3,
+  "done_reason": "stop",
+  "eval_count": 961,
+  "eval_duration": 10491843000,
+  "answer_tail": "og flyktninger til å komme seg til bide og jobber.\n\nAllemannsretten er også viktig fordi den gir deg rett til å hjelpe innvandrere og flyktninger til å komme seg til bide og jobber. Dette er viktig because det vil hjelpe deg til å hjelpe innvandrere og flyktninger til å komme seg til bide og jobber."
+ },
+ {
+  "model": "pllum-12b-instruct-2512:12b-q4_K_M",
+  "set": "writing-nb",
+  "index": 0,
+  "seed": 4,
+  "done_reason": "length",
+  "eval_count": 2048,
+  "eval_duration": 22713761000,
+  "answer_tail": " oppgave for å forsikre at det blir behandletd rett.\n\nI tillegg til å være grunnlag for den enkelte menneskes rettigheter, er allemannsretten også et viktig verktøy for rettens utførelse. Da rettens organer får rettsaker, må de sikre at det blir behandletd med hensyn til allmenninteresser og rettsik"
+ },
+ {
+  "model": "pllum-12b-instruct-2512:12b-q4_K_M",
+  "set": "writing-nb",
+  "index": 0,
+  "seed": 5,
+  "done_reason": "stop",
+  "eval_count": 167,
+  "eval_duration": 1784471000,
+  "answer_tail": "et av en egen minister.\n\nEnnemannsretten er et grunnlag for tryggleik i samfunnet.\n\nEnnemannsretten er et grunnlag for et velferds- og tryggleikssamfunn.\n\nEnnemannsretten er et grunnlag for en demokratisk og pluralistisk stat.\n\nEnnemannsretten er et grunnlag for ei likestilt og inkluderende samfunn."
+ },
+ {
+  "model": "pllum-12b-instruct-2512:12b-q4_K_M",
+  "set": "gsm8k",
+  "index": 211,
+  "seed": 1,
+  "done_reason": "stop",
+  "eval_count": 84,
+  "eval_duration": 894622000,
+  "answer_tail": "Since the white hens produce 5 eggs and Jerry has two more white hens than red hens, we can use the following equations:\n- 5(2 + x) = 42\n- 10 + 5x = 42\n- 5x = 32\n- x = <<6=6>>6\nTherefore, Jerry has 6 red hens.\n#### 6"
+ },
+ {
+  "model": "pllum-12b-instruct-2512:12b-q4_K_M",
+  "set": "gsm8k",
+  "index": 211,
+  "seed": 2,
+  "done_reason": "stop",
+  "eval_count": 149,
+  "eval_duration": 1593769000,
+  "answer_tail": "ber of white chickens is 2+R.\nThe number of eggs produced daily by the red chickens is 3R.\nThe number of eggs produced daily by the white chickens is 5(2+R)=10+5R.\nThe total number of eggs produced daily is 3R+10+5R=13R+10=42.\n13R=42-10=32\nR=32/13=<<32/13=2>>2\nThe number of red chickens is 2.\n#### 2"
+ },
+ {
+  "model": "pllum-12b-instruct-2512:12b-q4_K_M",
+  "set": "gsm8k",
+  "index": 211,
+  "seed": 3,
+  "done_reason": "stop",
+  "eval_count": 96,
+  "eval_duration": 1021820000,
+  "answer_tail": "Let r be the number of red chickens.\nThere are r + 2 white chickens.\nThe red chickens produce 3r eggs.\nThe white chickens produce 5(r + 2) eggs.\n42 = 3r + 5(r + 2)\n42 = 3r + 5r + 10\n42 = 8r + 10\n8r = 32\nr = 4\n#### 4"
+ },
+ {
+  "model": "pllum-12b-instruct-2512:12b-q4_K_M",
+  "set": "gsm8k",
+  "index": 211,
+  "seed": 4,
+  "done_reason": "stop",
+  "eval_count": 23,
+  "eval_duration": 235167000,
+  "answer_tail": "He has 16 red chickens, 18 white chickens, and 42 eggs every day."
+ },
+ {
+  "model": "pllum-12b-instruct-2512:12b-q4_K_M",
+  "set": "gsm8k",
+  "index": 211,
+  "seed": 5,
+  "done_reason": "stop",
+  "eval_count": 100,
+  "eval_duration": 1066130000,
+  "answer_tail": "Let r be the number of red chickens. The number of white chickens is r + 2.\nThe number of eggs laid by red chickens is 3r.\nThe number of eggs laid by white chickens is 5(r + 2) = 5r + 10.\n5r + 10 + 3r = 42\n8r + 10 = 42\n8r = 32\nr = 4\n#### 4"
+ },
+ {
+  "model": "pllum-12b-instruct-2512:12b-q4_K_M",
+  "set": "gsm8k",
+  "index": 593,
+  "seed": 1,
+  "done_reason": "length",
+  "eval_count": 2048,
+  "eval_duration": 22748137000,
+  "answer_tail": "ll.\nThe day after that it will be 1099490353152 feet x 2 = <<1099490353152*2=2198980706304>>2198980706304 feet tall.\nThe day after that it will be 2198980706304 feet x 2 = <<2198980706304*2=4397961412608>>4397961412608 feet tall.\nThe day after that it will be 4397961412608 feet x 2 = <<4397961412608"
+ },
+ {
+  "model": "pllum-12b-instruct-2512:12b-q4_K_M",
+  "set": "gsm8k",
+  "index": 593,
+  "seed": 2,
+  "done_reason": "stop",
+  "eval_count": 141,
+  "eval_duration": 1507262000,
+  "answer_tail": "ne day, it is 4 * 2 = <<4*2=8>>8 feet tall.\nAfter two days, it is 8 * 2 = <<8*2=16>>16 feet tall.\nAfter three days, it is 16 * 2 = <<16*2=32>>32 feet tall.\nAfter four days, it is 32 * 2 = <<32*2=64>>64 feet tall.\nThe beanstalk will be taller than Mark's window, which is 20 feet, after 4 days.\n#### 4"
+ },
+ {
+  "model": "pllum-12b-instruct-2512:12b-q4_K_M",
+  "set": "gsm8k",
+  "index": 593,
+  "seed": 3,
+  "done_reason": "length",
+  "eval_count": 2048,
+  "eval_duration": 22755330000,
+  "answer_tail": "ghth day, the beanstalk is 549755813888*2 = <<549755813888*2=1099511627776>>1099511627776 feet tall.\nOn the thirty-ninth day, the beanstalk is 1099511627776*2 = <<1099511627776*2=2199023255552>>2199023255552 feet tall.\nOn the fortieth day, the beanstalk is 2199023255552*2 = <<2199023255552*2=4398046"
+ },
+ {
+  "model": "pllum-12b-instruct-2512:12b-q4_K_M",
+  "set": "gsm8k",
+  "index": 593,
+  "seed": 4,
+  "done_reason": "stop",
+  "eval_count": 171,
+  "eval_duration": 1829303000,
+  "answer_tail": "2=16>>16 feet\n3. Calculate the third day: 16 feet x 2 = <<16*2=32>>32 feet\n4. Calculate the fourth day: 32 feet x 2 = <<32*2=64>>64 feet\n5. Calculate the fifth day: 64 feet x 2 = <<64*2=128>>128 feet\n6. Since 128 feet > 20 feet, it took 5 days for the beanstalk to grow taller than the window.\n#### 5"
+ },
+ {
+  "model": "pllum-12b-instruct-2512:12b-q4_K_M",
+  "set": "gsm8k",
+  "index": 593,
+  "seed": 5,
+  "done_reason": "stop",
+  "eval_count": 98,
+  "eval_duration": 1043796000,
+  "answer_tail": " 4 feet tall. Each day it doubles its height, so the next day it's 8 feet tall. On the third day it's 16 feet tall. On the fourth day it's 32 feet tall, and on the fifth day it's 64 feet tall. On the sixth day, the beanstalk is finally taller than the window, at 128 feet tall.\nThe final answer is 6."
+ },
+ {
+  "model": "pllum-12b-instruct-2512:12b-q4_K_M",
+  "set": "gsm8k",
+  "index": 1173,
+  "seed": 1,
+  "done_reason": "stop",
+  "eval_count": 153,
+  "eval_duration": 1637660000,
+  "answer_tail": "r of pods per box: 100 * 20% = <<100*20*0.01=20>>20 pods\nSo the new box has 100 + 20 = <<100+20=120>>120 pods\nThen we can calculate how many boxes you can buy for $12: 12 / 12 = <<12/12=1>>1 box\nFinally, we can figure out how many cycles you can run for $1: 120 / 1 = <<120/1=120>>120 cycles\n#### 120"
+ },
+ {
+  "model": "pllum-12b-instruct-2512:12b-q4_K_M",
+  "set": "gsm8k",
+  "index": 1173,
+  "seed": 2,
+  "done_reason": "stop",
+  "eval_count": 142,
+  "eval_duration": 1516264000,
+  "answer_tail": "The old box of pods has 100 pods. The new box has 20% more pods than 100 pods, so it has 100 * 1.2 = <<100*1.2=120>>120 pods.\nEach pod costs 12 / 100 = <<12/100=0.12>>0.12.\nUsing 1 pod per cycle, the new box will last for 120 / 0.12 = <<120/0.12=1000>>1000 cycles.\n#### 1000"
+ },
+ {
+  "model": "pllum-12b-instruct-2512:12b-q4_K_M",
+  "set": "gsm8k",
+  "index": 1173,
+  "seed": 3,
+  "done_reason": "stop",
+  "eval_count": 172,
+  "eval_duration": 1842104000,
+  "answer_tail": "\nA box with 20% more pods has 100 x 1.2 = <<100*1.2=120>>120 pods.\nSo you can get 120 / 1 = <<120/1=120>>120 cycles from one box.\nYou would have to pay $120 / $1 = <<120/1=120>>120 dollars to run the dishwasher 120 times.\nThis means you can run your dishwasher for $1 for <<120/120=1>>1 cycle.\n#### 1"
+ },
+ {
+  "model": "pllum-12b-instruct-2512:12b-q4_K_M",
+  "set": "gsm8k",
+  "index": 1173,
+  "seed": 4,
+  "done_reason": "stop",
+  "eval_count": 128,
+  "eval_duration": 1365251000,
+  "answer_tail": "There are 100/1.2 = <<100/1.2=83,33>>83,333 dishwashing cycles in a regular box.\nThere are 83,333 * 1.2 = <<83,333*1.2=100>>100 dishwashing cycles in the new box.\nYou can run 100/1 = <<100/1=100>>100 dishwashing cycles for $1 using 1 pod per cycle.\n#### 100"
+ },
+ {
+  "model": "pllum-12b-instruct-2512:12b-q4_K_M",
+  "set": "gsm8k",
+  "index": 1173,
+  "seed": 5,
+  "done_reason": "stop",
+  "eval_count": 152,
+  "eval_duration": 1625040000,
+  "answer_tail": "The new box will have 100 * 20/100 = <<100*20/100=20>>20 more pods.\nThere will be 100 + 20 = <<100+20=120>>120 pods in the new box.\nWith 1 pod per wash, the box will provide for 120/1 = <<120/1=120>>120 wash cycles.\nYou will pay $1 for 120/100 = <<120/100=1.20>>1.20 box of 100 pods.\n#### 1"
+ },
+ {
+  "model": "pllum-12b-instruct-2512:12b-q4_K_M",
+  "set": "gsm8k",
+  "index": 1187,
+  "seed": 1,
+  "done_reason": "stop",
+  "eval_count": 423,
+  "eval_duration": 4572399000,
+  "answer_tail": "rs per 15 minutes = <<0.041666667/0.25=0.166666667>>0.166666667\n9. 0.166666667 x 15 minutes = <<0.166666667*15=2.49999999>>2.49999999\n10. The answer is 2.5 hours, but he'll need to round up to the next hour. 2.5 hours is closest to 3 hours, so the answer is 3 hours.\n11. 3 hours is the answer.\n#### 3"
+ },
+ {
+  "model": "pllum-12b-instruct-2512:12b-q4_K_M",
+  "set": "gsm8k",
+  "index": 1187,
+  "seed": 2,
+  "done_reason": "length",
+  "eval_count": 2048,
+  "eval_duration": 22758292000,
+  "answer_tail": " it will take him 0.6 x 60 = <<0.6*60=36>>36 minutes.\nSo, it will take him 36/60 = <<36/60=0.6>>0.6 hours.\nSo, it will take him 0.6 x 60 = <<0.6*60=36>>36 minutes.\nSo, it will take him 36/60 = <<36/60=0.6>>0.6 hours.\nSo, it will take him 0.6 x 60 = <<0.6*60=36>>36 minutes.\nSo, it will take him 36/60"
+ },
+ {
+  "model": "pllum-12b-instruct-2512:12b-q4_K_M",
+  "set": "gsm8k",
+  "index": 1187,
+  "seed": 3,
+  "done_reason": "stop",
+  "eval_count": 242,
+  "eval_duration": 2600682000,
+  "answer_tail": "re left after 2 hours.\nJay still needs 60 snowballs, so he needs 60 - 8 = <<60-8=52>>52 more snowballs.\nIt takes 52 ÷ 40 = <<52/40=1,3>>1.3 hours to make 52 more snowballs.\nJay has 2 hours already, so it will take 2 + 1.3 = <<2+1.3=3.3>>3.3 hours to reach 60 snowballs.\nThe final answer is 3.3 hours."
+ },
+ {
+  "model": "pllum-12b-instruct-2512:12b-q4_K_M",
+  "set": "gsm8k",
+  "index": 1187,
+  "seed": 4,
+  "done_reason": "stop",
+  "eval_count": 294,
+  "eval_duration": 3167820000,
+  "answer_tail": "r hour * 3 = <<4*3=12>>12 snowballs lost after 3 hours\n60 snowballs - 12 snowballs = <<60-12=48>>48 snowballs after 3 hours\n48 snowballs - 8 snowballs = <<48-8=40>>40 snowballs after 3 hours\n40 snowballs + 20 snowballs = <<40+20=60>>60 snowballs after 3 hours\nAfter 3 hours he will have 60 snowballs."
+ },
+ {
+  "model": "pllum-12b-instruct-2512:12b-q4_K_M",
+  "set": "gsm8k",
+  "index": 1187,
+  "seed": 5,
+  "done_reason": "stop",
+  "eval_count": 143,
+  "eval_duration": 1527629000,
+  "answer_tail": "lf hour (2 snowballs x 2). Jay can make 24 snowballs every half hour (20 snowballs x 3). Jay makes 48 snowballs in a half hour (24 snowballs x 2). Jay can make 60 snowballs in 2 half hours (48 snowballs x 3/2). It takes Jay 120 minutes to have 60 snowballs. It takes Jay 2 hours to have 60 snowballs."
+ },
+ {
+  "model": "pllum-12b-instruct-2512:12b-q4_K_M",
+  "set": "gsm8k",
+  "index": 1213,
+  "seed": 1,
+  "done_reason": "stop",
+  "eval_count": 154,
+  "eval_duration": 1649372000,
+  "answer_tail": "rst 11 months, he will pay back 25*11 = <<25*11=275>>275.\nHe borrowed 300 from his sister, and 275 has been paid back so far, so he still owes 300 - 275 = <<300-275=25>>25.\nWhen he returns money to his sister in the twelfth month, he will pay back 25 + 25*0.02 = <<25+25*0.02=25.50>>25.50.\n#### 25.50"
+ },
+ {
+  "model": "pllum-12b-instruct-2512:12b-q4_K_M",
+  "set": "gsm8k",
+  "index": 1213,
+  "seed": 2,
+  "done_reason": "stop",
+  "eval_count": 145,
+  "eval_duration": 1549216000,
+  "answer_tail": "0. Stephen owes an additional 2% of his original debt, which is $300 x 0.02 = <<300*0.02=6>>6\nHe also paid $25 x 11 = <<25*11=275>>275 over the first 11 months.\nThe remaining balance is $306 - $275 = <<306-275=31>>31.\nTherefore, Stephen will pay $31 + $6 = <<31+6=37>>37 on the twelfth month.\n#### 37"
+ },
+ {
+  "model": "pllum-12b-instruct-2512:12b-q4_K_M",
+  "set": "gsm8k",
+  "index": 1213,
+  "seed": 3,
+  "done_reason": "stop",
+  "eval_count": 130,
+  "eval_duration": 1388591000,
+  "answer_tail": "Stephen owed his sister $300, plus 2% of $300, which is $300*0.02=$<<300*0.02=6>>6.\nThis is a total of $306.\nHe paid $25 for 11 months, which is $25*11=$<<25*11=275>>275.\nSo Stephen will owe $306-$275=$<<306-275=31>>31 at the end of the twelfth month.\n#### 31"
+ },
+ {
+  "model": "pllum-12b-instruct-2512:12b-q4_K_M",
+  "set": "gsm8k",
+  "index": 1213,
+  "seed": 4,
+  "done_reason": "stop",
+  "eval_count": 159,
+  "eval_duration": 1702222000,
+  "answer_tail": "irst 11 months. This means that he still owes his sister $300 - $275 = $25.\nIf he promised to pay back an additional 2% of the money he borrowed, this means he will pay back an additional $25 x 0.02 = $0.50.\nThis means that he will pay a total of $25 + $0.50 = $25.50 in the twelfth month.\n#### 25.50"
+ },
+ {
+  "model": "pllum-12b-instruct-2512:12b-q4_K_M",
+  "set": "gsm8k",
+  "index": 1213,
+  "seed": 5,
+  "done_reason": "stop",
+  "eval_count": 76,
+  "eval_duration": 805763000,
+  "answer_tail": "Stephen owed his sister $300 in total. To calculate the interest, multiply $300 by 0.02. $300 \\times 0.02 = 6. 6 + 300 = 306. Stephen will have to pay his sister a total of $306 on the twelfth month."
+ }
+]
