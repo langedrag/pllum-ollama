@@ -4,8 +4,9 @@ Run PLLuM 12B Instruct 2512 in [Ollama](https://ollama.com). PLLuM is a family o
 Polish, made by the PLLuM consortium and, since 2025, developed under HIVE AI. The 12-billion-parameter instruct model
 is built on Mistral-Nemo-Base-2407. Its makers publish the weights as safetensors only, no GGUF. This repository
 converts the official weights, unchanged, into the GGUF file format Ollama runs, in two sizes: Q8_0 (13.0 GB, closest
-to the original) and Q4_K_M (7.5 GB, for smaller graphics cards). It also holds the tests and their results. Build it
-yourself (see Build). The text for its page on ollama.com is in `ollama-page.md`.
+to the original) and Q4_K_M (7.5 GB, for smaller graphics cards). It also holds the tests and their results. Ready to run:
+[ollama.com/langedrag/pllum-12b-instruct-2512](https://ollama.com/langedrag/pllum-12b-instruct-2512), whose text is in
+`ollama-page.md`; or build it yourself (see Build).
 
 Unofficial: not affiliated with or endorsed by the PLLuM consortium or HIVE AI. Model and scripts are Apache 2.0. Built
 and tested on 2026-12-16 and 2026-12-17 on Ubuntu 24.04, an NVIDIA RTX 3090 (24 GB) and Ollama 0.40.11, with flash
@@ -26,8 +27,8 @@ attention on and the KV cache at q8_0 (`OLLAMA_FLASH_ATTENTION=1`, `OLLAMA_KV_CA
   and 3 (Q4_K_M) of 5 seeds with Ollama's default sampling. Set a maximum answer length (`num_predict`).
 
 ```bash
-ollama run pllum-12b-instruct-2512:12b-q4_K_M      # after Build: 7.5 GB file
-ollama run pllum-12b-instruct-2512:12b-q8_0        # 13.0 GB file, closest to the original
+ollama run langedrag/pllum-12b-instruct-2512               # Q4_K_M, 7.5 GB file
+ollama run langedrag/pllum-12b-instruct-2512:12b-q8_0      # Q8_0, 13.0 GB file, closest to the original
 ```
 
 ## Before you use it
@@ -79,26 +80,27 @@ git clone --depth 1 --branch b13338 https://github.com/ggml-org/llama.cpp
 pip install -r llama.cpp/requirements/requirements-convert_hf_to_gguf.txt cmake==4.3.2 huggingface_hub
 (cd llama.cpp && cmake -B build -DGGML_CUDA=OFF -DLLAMA_CURL=OFF -DLLAMA_BUILD_TESTS=OFF \
   && cmake --build build --target llama-quantize llama-tokenize -j)
-hf download CYFRAGOVPL/PLLuM-12B-instruct-2512 --revision 2982a0b979c23af81a37cc47fa40007e2bd47e2a --local-dir hf
+hf download CYFRAGOVPL/PLLuM-12B-instruct-2512 --revision 2982a0b979c23af81a37cc47fa40007e2bd47e2a --local-dir PLLuM-12B-instruct-2512
 scripts/build.sh      # needs a local Ollama on :11434 for the last step
 ```
 
-`build.sh`: bf16 conversion, header checks (40 blocks, `rope.freq_base` 1000000, `tekken` tokenizer, BOS added),
+`build.sh`: bf16 conversion, header checks (model name, 40 blocks, `rope.freq_base` 1000000, `tekken` tokenizer, BOS added),
 Q4_K_M and Q8_0 with a tokenizer check each, sha256, then `ollama create` from `Modelfile.in` with this repository's
 `LICENSE` appended. The 24.5 GB bf16 file is deleted once the two quantizations and the hashes exist. Disk needed:
-about 90 GB at the peak (download, bf16, both files and Ollama's copies of them); the script stops at 80% disk use.
+about 90 GB at the peak (download, bf16, both files and Ollama's copies of them); the script stops when less than 30 GB of disk are free.
 
 Ollama settings (`Modelfile.in`): context 32768 tokens (the model supports 131,072), no sampling values or system
 prompt (the card's example uses temperature 0.3 in a code snippet but gives no recommendation), end token from the GGUF
 (`</s>`).
 
-Built twice from the script on 2026-12-16 and 2026-12-17: all three files had the same sha256 both times.
+Built twice from the script on 2026-12-17: all three files had the same sha256 both times. The tests below ran on an earlier
+build that differed only in its name fields (`general.*`); its tensor data is byte-identical to these files'.
 
 | File | sha256 | Bytes |
 |---|---|---|
-| `pllum-12b-instruct-2512-bf16.gguf` (deleted by the script) | `0d4be3068fd066e7c1bb377cb3b59d1360831ce66308eb7cc58f7331687ffdf7` | 24,504,276,608 |
-| `pllum-12b-instruct-2512-Q4_K_M.gguf` | `77f71cd09169122d651a4f91484cb7f820e4444a127c04184a88f0d0c2f98b3b` | 7,477,204,608 |
-| `pllum-12b-instruct-2512-Q8_0.gguf` | `aeacad8c5a267cac7fd629affbb1f661b87e14e7114b36b96422dc290ce6771e` | 13,022,369,408 |
+| `pllum-12b-instruct-2512-bf16.gguf` (deleted by the script) | `f280fda2920e284ed2311e3498f70533754b611dbaa9a8ab29bff9cddedb73c9` | 24,504,276,768 |
+| `pllum-12b-instruct-2512-Q4_K_M.gguf` | `047201adcde84f85b03792e3731a0ded440552090527ed10b3e41d3826eaae5d` | 7,477,204,768 |
+| `pllum-12b-instruct-2512-Q8_0.gguf` | `37bee864e522dc25628474c8cf6ba5411fdde2f93a5d31f01fc8affdea2b58df` | 13,022,369,568 |
 
 ## Tests and results
 
