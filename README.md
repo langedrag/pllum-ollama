@@ -126,7 +126,8 @@ python3 scripts/quality_check.py http://localhost:11434 datasets quality pllum-1
 
 Quality (`quality_check.py`): Belebele, 7 languages with 60 items each (420 items), spread evenly over each file;
 GSM8K, 100 items; the same items and prompts as prelude-ollama's; greedy, seed 42, `num_ctx` 8192, at most 2048
-tokens. The prompt asks for the answer number only. Per item (answer, right, seconds, tokens):
+tokens. Belebele asks for the answer's number only, GSM8K for
+steps, then the answer as a number. Per item (answer, right, seconds, tokens):
 `results/quality/*.items.jsonl`. They also hold six short writing prompts in six languages, stored for reading and
 not scored. The median time per Belebele answer is under 0.2 seconds for both files.
 
